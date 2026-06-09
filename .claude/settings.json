@@ -1,0 +1,45 @@
+{
+  "$comment": "Enforcement hooks for Claude Code — makes the CLAUDE.md rules RUN, not just suggest. Adjust the npm scripts to match your project. Remove any hook your project doesn't need.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=$(node -e \"let d='';process.stdin.on('data',c=>d+=c);process.stdin.on('end',()=>{try{process.stdout.write(JSON.parse(d).tool_input.file_path||'')}catch(e){}})\"); case \"$f\" in *.ts|*.tsx|*.js|*.jsx|*.json|*.css|*.md) npx prettier --write \"$f\" >/dev/null 2>&1 || true ;; esac",
+            "description": "Auto-format edited files with Prettier"
+          },
+          {
+            "type": "command",
+            "command": "f=$(node -e \"let d='';process.stdin.on('data',c=>d+=c);process.stdin.on('end',()=>{try{process.stdout.write(JSON.parse(d).tool_input.file_path||'')}catch(e){}})\"); case \"$f\" in *.ts|*.tsx|*.js|*.jsx) npx eslint --fix \"$f\" >/dev/null 2>&1 || true ;; esac",
+            "description": "Auto-fix lint issues on edited source files"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"let d='';process.stdin.on('data',c=>d+=c);process.stdin.on('end',()=>{try{const i=JSON.parse(d);const c=i.tool_input&&i.tool_input.content||'';if(c.split('\\n').length>800){console.error('[hook] BLOCKED: file exceeds 800 lines — split into smaller modules');process.exit(2)}}catch(e){}process.exit(0)})\"",
+            "description": "Block writes that exceed 800 lines (file-size guardrail)"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx tsc --noEmit --pretty false 2>&1 | head -40 || true",
+            "description": "Type-check at end of session so type errors surface before you commit"
+          }
+        ]
+      }
+    ]
+  }
+}

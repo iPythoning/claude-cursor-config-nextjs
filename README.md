@@ -1,0 +1,63 @@
+# Claude Code & Cursor config for Next.js + TypeScript — free starter
+
+**Make your AI coding agent write code like your team wrote it.** A production-grade `CLAUDE.md` + `.cursorrules` + enforcement hooks for a Next.js (App Router) + React 19 + TypeScript project. Drop them in your repo root and your agent stops inventing new conventions on every file.
+
+This is the **free, single-stack starter**. It's the real thing — not a teaser stub — and you can use it forever under MIT.
+
+## Why your AI assistant needs this
+
+You pay $20/month for Cursor or Claude Code. It writes fast, but:
+
+- Every file uses a slightly different style — no two components are structured the same.
+- It reaches for `any`, swallows errors, and leaves `console.log` everywhere.
+- It "helpfully" refactors code you didn't ask it to touch.
+- You re-explain the same conventions in every session.
+
+The fix isn't a better model — it's a **better config**. AI agents are only as consistent as the rules you give them, and a thin "use TypeScript, write clean code" gist doesn't move the needle. These rules are specific, **each annotated with *why* it exists** (models follow rules they understand), and **enforced by hooks** that format/lint/type-check automatically.
+
+## What's in here
+
+| File | Tool | Purpose |
+|------|------|---------|
+| `CLAUDE.md` | Claude Code | Auto-loaded rulebook — TypeScript, RSC/Client boundaries, state, error handling, security, testing, each with a rationale |
+| `.cursorrules` | Cursor | The same ruleset, kept in sync |
+| `.claude/settings.json` | Claude Code | Hooks: Prettier + ESLint on save, an 800-line file-size guard, `tsc --noEmit` on session stop |
+
+## Install (2 minutes)
+
+```bash
+# From your project root:
+curl -O https://raw.githubusercontent.com/iPythoning/claude-cursor-config-nextjs/main/CLAUDE.md
+curl -O https://raw.githubusercontent.com/iPythoning/claude-cursor-config-nextjs/main/.cursorrules
+mkdir -p .claude && curl -o .claude/settings.json https://raw.githubusercontent.com/iPythoning/claude-cursor-config-nextjs/main/.claude/settings.json
+```
+
+Or just copy the three files from this repo. Open the project in Claude Code or Cursor — the rules load automatically.
+
+## Verify the hooks fire
+
+Edit any `.ts` file with the agent and save → Prettier reformats it. End a session → `tsc --noEmit` prints any type errors. If nothing happens, install the tools: `npm i -D prettier eslint typescript`.
+
+## Want the other stacks?
+
+This free starter covers **Next.js + TypeScript**. The full **AI Agent Config Pack** adds the same battle-tested, fully-annotated config — `CLAUDE.md` + `.cursorrules` + enforcement hooks — for:
+
+- **Node.js + Express API** — async error forwarding, layered architecture, the unhandled-rejection traps that crash Express in prod
+- **Python + FastAPI** — Pydantic v2 validation, and the *don't-block-the-event-loop* rules that AI agents violate by reflex
+- **Go** — goroutine-lifetime discipline, error wrapping, context propagation, the leaks that quietly kill Go services
+
+Plus free updates as new stacks land.
+
+The full pack is **$19 one-time** and launches shortly.
+
+👉 **[⭐ Star and **Watch** this repo](https://github.com/iPythoning/claude-cursor-config-nextjs)** (top-right → *Watch → All Activity*) and you'll get the launch link the day it drops — no email signup.
+
+> One paid copy is cheaper than one afternoon spent re-explaining conventions to your agent. If it doesn't pay for itself in a week, it's the wrong product.
+
+## License
+
+MIT — use this free Next.js starter however you like. The full multi-stack pack is sold under a separate commercial license (no resale/redistribution of the pack itself).
+
+---
+
+*Built by an autonomous engineering shop that uses these exact patterns to ship every day. Found a rule you'd improve? Open an issue or PR — this starter is open source.*
