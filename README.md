@@ -48,9 +48,25 @@ This free starter covers **Next.js + TypeScript**. The full **AI Agent Config Pa
 
 Plus free updates as new stacks land.
 
-The full pack is **$19 one-time** and launches shortly.
+The full pack is **$19 one-time** — buy now with crypto (USDC on Arbitrum) or wait for the Gumroad launch.
 
-👉 **[⭐ Star and **Watch** this repo](https://github.com/iPythoning/claude-cursor-config-nextjs)** (top-right → *Watch → All Activity*) and you'll get the launch link the day it drops — no email signup.
+### Buy with USDC (instant delivery)
+
+Send **19 USDC** on **Arbitrum** to:
+
+```
+0x6024AB6263AB33150C4Ab83E74733AD42fdD71C4
+```
+
+![USDC Payment QR](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=ethereum:0x6024AB6263AB33150C4Ab83E74733AD42fdD71C4@42161?value=19&token=0xaf88d065e77c8cC2239327C5EDb3A432268e5831)
+
+1. Send exactly **19 USDC** (Arbitrum network, gas < $0.01)
+2. After sending, **[open a delivery issue](https://github.com/iPythoning/claude-cursor-config-nextjs/issues/new?title=Payment+%5Bpaste+your+TX+hash%5D&body=TX+hash%3A+%0AEmail+for+delivery%3A+%0AArbitrum+address+you+sent+from%3A+%0A%0A%2A%2APlease+send+the+zip+to+the+email+above.%2A%2A)** with your TX hash + email
+3. You'll receive the `.zip` within 24 hours
+
+Need help? USDC on Arbitrum is available on Coinbase, Binance, and most major exchanges. [Bridge to Arbitrum](https://bridge.arbitrum.io/) if your USDC is on another network.
+
+> Prefer card/PayPal? ⭐ Star + Watch this repo — Gumroad link drops when the payment gate opens.
 
 > One paid copy is cheaper than one afternoon spent re-explaining conventions to your agent. If it doesn't pay for itself in a week, it's the wrong product.
 
