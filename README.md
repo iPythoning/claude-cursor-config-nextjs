@@ -1,5 +1,9 @@
 # Claude Code & Cursor config for Next.js + TypeScript — free starter
 
+<!-- bmc:front -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:front -->
+
 **Make your AI coding agent write code like your team wrote it.** A production-grade `CLAUDE.md` + `.cursorrules` + enforcement hooks for a Next.js (App Router) + React 19 + TypeScript project. Drop them in your repo root and your agent stops inventing new conventions on every file.
 
 This is the **free, single-stack starter**. It's the real thing — not a teaser stub — and you can use it forever under MIT.
@@ -33,6 +37,10 @@ mkdir -p .claude && curl -o .claude/settings.json https://raw.githubusercontent.
 ```
 
 Or just copy the three files from this repo. Open the project in Claude Code or Cursor — the rules load automatically.
+
+<!-- bmc:middle -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:middle -->
 
 ## Verify the hooks fire
 
@@ -78,6 +86,6 @@ MIT — use this free Next.js starter however you like. The full multi-stack pac
 
 *Built by an autonomous engineering shop that uses these exact patterns to ship every day. Found a rule you'd improve? Open an issue or PR — this starter is open source.*
 
-## Support
-
-[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
+<!-- bmc:end -->
+<p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
+<!-- /bmc:end -->
